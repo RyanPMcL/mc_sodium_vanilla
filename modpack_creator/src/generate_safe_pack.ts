@@ -16,6 +16,24 @@ import { resource_pack_list } from "./resource_pack_list"
  */
 async function generate_safe_pack(): Promise<void> {
   const safe_mod_list = get_safe_mod_list()
+
+  // Ryan's additions on top of upstream's safe list.
+  // Controlify adds controller support for Steam Deck use; its required
+  // dependencies (Fabric API, YACL) are already in the safe pack.
+  const extra_mods = [
+    {
+      identifier: "controlify",
+      category: "useful",
+      method: "modrinth"
+    }
+  ] as const
+
+  for (const extra_mod of extra_mods) {
+    if (!safe_mod_list.some((mod) => mod.identifier === extra_mod.identifier)) {
+      safe_mod_list.push({ ...extra_mod })
+    }
+  }
+
   const result = await install_packwiz_content(safe_mod_list, resource_pack_list)
 
   const installed = new Set<string>()
@@ -47,7 +65,7 @@ async function generate_safe_pack(): Promise<void> {
     }
   }
 
-  const essential_mods = ["fabric-api", "sodium"]
+  const essential_mods = ["fabric-api", "sodium", "controlify"]
   const missing_essential = essential_mods.filter((identifier) => !installed.has(identifier))
 
   if (missing_essential.length > 0) {
