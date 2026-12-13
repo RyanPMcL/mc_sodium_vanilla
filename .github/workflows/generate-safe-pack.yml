@@ -129,8 +129,13 @@ jobs:
       - name: Commit and push safe branch
         working-directory: /tmp/sodium-vanilla-safe
         run: |
-          git add -A
+          # Publish only the packwiz files Prism needs, as an orphan branch.
+          # Including .github/workflows in a branch pushed with GITHUB_TOKEN
+          # is rejected because the token has no workflows permission.
           upstream_commit="$(git rev-parse --short HEAD)"
+          git checkout --orphan safe-generated
+          git rm -rf --cached . >/dev/null
+          git add pack.toml index.toml mods resourcepacks .packwizignore
           git commit -m "Generate safe Sodium Vanilla pack from upstream $upstream_commit"
           git push --force origin HEAD:safe
 
