@@ -65,7 +65,7 @@ async function generate_safe_pack(): Promise<void> {
     }
   }
 
-  const essential_mods = ["fabric-api", "sodium", "controlify"]
+  const essential_mods = ["fabric-api", "sodium", "controlify", "no-chat-reports"]
   const missing_essential = essential_mods.filter((identifier) => !installed.has(identifier))
 
   if (missing_essential.length > 0) {
