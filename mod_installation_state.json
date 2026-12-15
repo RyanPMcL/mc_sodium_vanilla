@@ -185,6 +185,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "inventory-profiles-next",
+      "category": "cheating",
+      "method": "modrinth"
+    },
+    {
       "identifier": "shulkerboxtooltip",
       "category": "cheating",
       "method": "modrinth"
@@ -215,6 +220,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "visual-workbench",
+      "category": "visual",
+      "method": "modrinth"
+    },
+    {
       "identifier": "lmd",
       "category": "optimization",
       "method": "modrinth"
@@ -231,6 +241,16 @@
     },
     {
       "identifier": "durability-tooltip",
+      "category": "visual",
+      "method": "modrinth"
+    },
+    {
+      "identifier": "cut-through",
+      "category": "cheating",
+      "method": "modrinth"
+    },
+    {
+      "identifier": "particle-rain",
       "category": "visual",
       "method": "modrinth"
     },
@@ -374,12 +394,6 @@
       "alternatives": []
     },
     {
-      "identifier": "inventory-profiles-next",
-      "category": "cheating",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
       "identifier": "yosbr",
       "category": "useful",
       "method": "modrinth",
@@ -387,12 +401,6 @@
     },
     {
       "identifier": "capes",
-      "category": "visual",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "visual-workbench",
       "category": "visual",
       "method": "modrinth",
       "alternatives": []
@@ -434,12 +442,6 @@
       "alternatives": []
     },
     {
-      "identifier": "cut-through",
-      "category": "cheating",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
       "identifier": "what-are-they-up-to",
       "category": "cheating",
       "method": "modrinth",
@@ -453,12 +455,6 @@
     },
     {
       "identifier": "blur-plus",
-      "category": "visual",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "particle-rain",
       "category": "visual",
       "method": "modrinth",
       "alternatives": []
