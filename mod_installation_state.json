@@ -316,6 +316,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "ears",
+      "category": "visual",
+      "method": "modrinth"
+    },
+    {
       "identifier": "resourcify",
       "category": "useful",
       "method": "modrinth"
@@ -515,12 +520,6 @@
     {
       "identifier": "jjelytraswap",
       "category": "cheating",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "ears",
-      "category": "visual",
       "method": "modrinth",
       "alternatives": []
     },

@@ -101,6 +101,11 @@ hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
 metafile = true
 
 [[files]]
+file = "mods/ears.pw.toml"
+hash = "3e6f2fe22abbd2f1ee6798a3f2aa1881fb676348e2b1a4e79fa3d754b25d6a1c"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
@@ -252,7 +257,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "3415f5b2d437b50c9a3055430f6afe34ce3a3012a65a05280babcd892fbd0149"
+hash = "ee487430c8d5d405a0e64bcea5d47a7f2da8cb1776b7aed8b1aa37198b22a64f"
 metafile = true
 
 [[files]]

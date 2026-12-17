@@ -99,7 +99,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [ ] [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [x] [Inventory Particles](https://modrinth.com/mod/inventory-particles)
 - [x] [Real Arrow Tip](https://modrinth.com/mod/real-arrow-tip)
-- [ ] [Ears](https://modrinth.com/mod/ears)
+- [x] [Ears](https://modrinth.com/mod/ears)
 - [ ] [Signed Paintings](https://modrinth.com/mod/signed-paintings)
 
 #### Useful
