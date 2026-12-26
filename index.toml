@@ -156,6 +156,11 @@ hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
 metafile = true
 
 [[files]]
+file = "mods/in-game-account-switcher.pw.toml"
+hash = "8145a14b3b92c55949f34fda3f64f89af221a0d924c70532a213091801690e31"
+metafile = true
+
+[[files]]
 file = "mods/inventory-particles.pw.toml"
 hash = "8682dcb84f3fe1c68e92231876ceb85f4c7005baafb454b1250e82170bf0ea56"
 metafile = true

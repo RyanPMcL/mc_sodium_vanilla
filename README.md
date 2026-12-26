@@ -122,7 +122,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [ ] [Pistorder](https://modrinth.com/mod/pistorder)
 - [x] [Respackopts](https://modrinth.com/mod/respackopts)
 - [ ] [Borderless Fullscreen](https://modrinth.com/mod/borderless-fullscreen)
-- [ ] [In-Game Account Switcher](https://modrinth.com/mod/in-game-account-switcher)
+- [x] [In-Game Account Switcher](https://modrinth.com/mod/in-game-account-switcher)
 - [x] [Resourcify](https://modrinth.com/mod/resourcify)
 
 #### Cheating

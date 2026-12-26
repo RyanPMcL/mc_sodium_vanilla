@@ -321,6 +321,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "in-game-account-switcher",
+      "category": "useful",
+      "method": "modrinth"
+    },
+    {
       "identifier": "resourcify",
       "category": "useful",
       "method": "modrinth"
@@ -521,12 +526,6 @@
     {
       "identifier": "ears",
       "category": "visual",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "in-game-account-switcher",
-      "category": "useful",
       "method": "modrinth",
       "alternatives": []
     }
