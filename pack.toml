@@ -1,0 +1,13 @@
+name = "Sodium Vanilla"
+author = "0_byte"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9b4f384daede3519117e3a66772b857d647d1c9c1130d3e674dfd64cbbf65596"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"

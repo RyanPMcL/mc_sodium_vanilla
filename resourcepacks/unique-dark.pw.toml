@@ -1,0 +1,13 @@
+name = "Unique Dark"
+filename = "Unique Dark - Lite - 1.20.2-26.x.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BaY1UdGV/versions/mYPkzE7L/Unique%20Dark%20-%20Lite%20-%201.20.2-26.x.zip"
+hash-format = "sha512"
+hash = "aea20499e166d5dbcfe2f675d16e00e6aab2d8e6888de0b21edc14cdb0ab7cf25d76daf32f2fde0905a30a768f375434bca81f60b09e9a2b362ae00b6b1e9720"
+
+[update]
+[update.modrinth]
+mod-id = "BaY1UdGV"
+version = "mYPkzE7L"
