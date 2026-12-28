@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/asphodel-api.pw.toml"
-hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
+hash = "ddab6e86e1d426e23e921ad490b02f2feb3a619b6aa2f347c8dd818f16c25776"
 metafile = true
 
 [[files]]
@@ -41,13 +41,18 @@ hash = "7acb6d622014d2c3ea6f328b3453056fa9d73524988941b04581ba3793b32706"
 metafile = true
 
 [[files]]
+file = "mods/capes.pw.toml"
+hash = "20b8d992a941c3ead3ac810c39381436ea284198e28a7db2f637646a36bcc234"
+metafile = true
+
+[[files]]
 file = "mods/carpet.pw.toml"
 hash = "60b12add02bb313c9d4297ec244cc75bfb2317af0745548fc6fdd0a8d88680eb"
 metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
+hash = "cf0d87978993c883dc695bae7aa044c0286fbe7e313ab0bee61695136693e439"
 metafile = true
 
 [[files]]
@@ -127,7 +132,7 @@ metafile = true
 
 [[files]]
 file = "mods/fallingleaves.pw.toml"
-hash = "765af1f2ebe3a2bde6c1b9c9dce30c24cd15d05801c87c85c2da9abb83d60c77"
+hash = "6cc794e2ed2a59167abfcc79a0128d9349e42a8031ecd85cb29486f607b14b9a"
 metafile = true
 
 [[files]]
@@ -143,6 +148,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "76379824ff718394e9b8cf9fbcf0de6525fbf436bd191d341178c22ccf95f9dd"
 metafile = true
 
 [[files]]
@@ -207,7 +217,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "8d72aa2be5b9ea10d244b5fee0f1ef6c5df5aaa56c67b2b323bc485e123c18a8"
+hash = "e45bec9a3ef04d5ac6e655969edc263af118c3def55a73c8d1755bea95ce3a35"
 metafile = true
 
 [[files]]
@@ -227,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "0776cb80decbbcdd922b7f7f190543ba8178db741214b51746180641ab405856"
+hash = "be7c7734049b82a942342c6e513cb828e9ffc61fcb3425ebea14229cb1fddd68"
 metafile = true
 
 [[files]]
@@ -237,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "e6e2ddb4ed1f7171ee83e80aea6250dadeaf638ae7ad96cb62dd1427636c3462"
+hash = "0d749aa5f9749ca11fa2b018368550bf340ac645669cd2ef11705d9279b890d5"
 metafile = true
 
 [[files]]
@@ -268,6 +278,11 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "d25dc38f5355fd81ad5544a9ac42b2d523e6bf4e58d49eefb941112f50625257"
 metafile = true
 
 [[files]]
@@ -326,6 +341,11 @@ hash = "7aa150560059aeecf9f2c36a62ba22a29d1917e0c7e416b66003c425708c17c0"
 metafile = true
 
 [[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "826f292afbbad3a905119bc3e028f3f61f931b513906df324b41f959f92a79fc"
+metafile = true
+
+[[files]]
 file = "mods/signed-paintings.pw.toml"
 hash = "a595fe857e44f2c70f6306c702045d71f865ca3f3a4675dc95ed4754b52cb63e"
 metafile = true
@@ -366,13 +386,8 @@ hash = "cc70a9f4312714abb08db4ce5eb85b4a5f113388020689df5f34b85a0cf7f45e"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "8ea4631a251f87f1592be119333bd787ead34a939bd16427e9d0320b4a56d7a5"
-metafile = true
-
-[[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "f46acc1123d6e09eff3e58f44ec3fe61e71e637df130185e7682db413d9383a8"
+hash = "02edef07502934646b54ca4b805bb2719681888dc73947b0ddd660e6596173ec"
 metafile = true
 
 [[files]]
@@ -411,6 +426,11 @@ hash = "9f321fd94f6a53c776c22ecd84ddcf9836b3a47bdcace3d9d5620e6de3f76764"
 metafile = true
 
 [[files]]
+file = "resourcepacks/even-better-enchants.pw.toml"
+hash = "26c0e4a143ee9c0aa5c257996a7efba141c30674f2b0209af5c263c36db555ea"
+metafile = true
+
+[[files]]
 file = "resourcepacks/low-on-fire.pw.toml"
 hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
 metafile = true
@@ -423,6 +443,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/redstone-tweaks.pw.toml"
 hash = "335a8e0b6b164658d6ba3414deb0314669c316adf0e96f85f9daa6bc68295811"
+metafile = true
+
+[[files]]
+file = "resourcepacks/small-shield-totem.pw.toml"
+hash = "06aa120bed25f9245ec0d900d5db7e12f4ff02d19286321ed5f3296c54fa24f3"
 metafile = true
 
 [[files]]
