@@ -131,6 +131,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "moreculling",
+      "category": "optimization",
+      "method": "modrinth"
+    },
+    {
       "identifier": "carpet",
       "category": "useful",
       "method": "modrinth"
@@ -217,6 +222,11 @@
     {
       "identifier": "c2me-fabric",
       "category": "optimization",
+      "method": "modrinth"
+    },
+    {
+      "identifier": "ambientsounds",
+      "category": "useful",
       "method": "modrinth"
     },
     {
@@ -365,12 +375,6 @@
       ]
     },
     {
-      "identifier": "moreculling",
-      "category": "optimization",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
       "identifier": "memoryleakfix",
       "category": "optimization",
       "method": "modrinth",
@@ -403,12 +407,6 @@
     {
       "identifier": "ebe",
       "category": "optimization",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "ambientsounds",
-      "category": "useful",
       "method": "modrinth",
       "alternatives": []
     },
