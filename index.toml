@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/inventory-particles.pw.toml"
-hash = "8682dcb84f3fe1c68e92231876ceb85f4c7005baafb454b1250e82170bf0ea56"
+hash = "99418f9640206f4b27927f1d96596367e95d2707698a04597cd9d58485ad3328"
 metafile = true
 
 [[files]]
@@ -337,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "93e3a7024f90cf2edfbb2c92c486c7a3ecf1d2fb47e86f9170b297dc37192eca"
+hash = "d3760288afc35e3d42d961863af170f0fb319eeff3c7de45a0550e2dfa40c4cc"
 metafile = true
 
 [[files]]
@@ -443,6 +443,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/even-better-enchants.pw.toml"
 hash = "26c0e4a143ee9c0aa5c257996a7efba141c30674f2b0209af5c263c36db555ea"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops.pw.toml"
+hash = "43bf7103961332b7032ccb9193aca3874266a0a528830113037a29bcbc697eb9"
 metafile = true
 
 [[files]]
