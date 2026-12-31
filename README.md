@@ -84,7 +84,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Make Bubbles Pop](https://modrinth.com/mod/make_bubbles_pop)
 - [x] [Durability Tooltip](https://modrinth.com/mod/durability-tooltip)
 - [ ] [ToolTipFix](https://modrinth.com/mod/tooltipfix)
-- [ ] [Blur+](https://modrinth.com/mod/blur-plus)
+- [x] [Blur+](https://modrinth.com/mod/blur-plus)
 - [x] [Particle Rain](https://modrinth.com/mod/particle-rain)
 - [ ] [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin)
 - [ ] [Highlight](https://modrinth.com/mod/highlight)

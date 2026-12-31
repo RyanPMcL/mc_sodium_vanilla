@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/asphodel-api.pw.toml"
-hash = "ddab6e86e1d426e23e921ad490b02f2feb3a619b6aa2f347c8dd818f16c25776"
+hash = "dbf98459f1c14a317322d0e7dd8bde16b75cacb993e568aefefa33f0caa0b651"
 metafile = true
 
 [[files]]
@@ -33,6 +33,11 @@ metafile = true
 [[files]]
 file = "mods/baguettelib.pw.toml"
 hash = "00f08bb17d9d3e662122b73be25dedb4f2f8d5375a92c146679430faf0d6f77e"
+metafile = true
+
+[[files]]
+file = "mods/blur-plus.pw.toml"
+hash = "34ddd4dd06ee90d8ce9a580359feec768991695bb5242384e23004d38676af7b"
 metafile = true
 
 [[files]]
@@ -262,7 +267,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
 metafile = true
 
 [[files]]
@@ -282,7 +287,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "cf447259edc0785e7e42a419f7a9ea4c346bdcff835b61e7106729abad5973b6"
+hash = "b3c2e98e75a027412c1e9eee85000cc544ae94a6a7c107bc163e9fe2def235e3"
 metafile = true
 
 [[files]]
@@ -367,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-armor-hud.pw.toml"
-hash = "3a2dba95446c2f4091975aa71abc02ebb74977de9c48c50428ba1ed68881652f"
+hash = "b4283223971a9f9bececc69695e780447d0bab1130c24574e4929f0235b54a57"
 metafile = true
 
 [[files]]
@@ -392,7 +397,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "33f3c895c1122219395589b4b432cfaa808df9dd46f6782a5547c6f7bb34da78"
+hash = "503f71abbe30e55243114de65671abcaed7c7e27a401eaba2f080131f0cb8506"
 metafile = true
 
 [[files]]
@@ -417,12 +422,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "02d52352b7b1eff2eb5eaa151ad2638ac53897857b8caf89d89a05096eecd06c"
+hash = "a4619ab2531f2f912aa27ece24f5bcdbc6ad6ba19e860ef7d98f6c6fed187e28"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "3ea87bda8400884cceb6ae96c604add1a2a553a9090fa97cdba4f9c27d334834"
+hash = "f86637ff277af15d143296099c11dbfa9cb7a317d9899279c4b8d9476c30d6b9"
 metafile = true
 
 [[files]]

@@ -275,6 +275,11 @@
       "method": "modrinth"
     },
     {
+      "identifier": "blur-plus",
+      "category": "visual",
+      "method": "modrinth"
+    },
+    {
       "identifier": "particle-rain",
       "category": "visual",
       "method": "modrinth"
@@ -454,12 +459,6 @@
     },
     {
       "identifier": "tooltipfix",
-      "category": "visual",
-      "method": "modrinth",
-      "alternatives": []
-    },
-    {
-      "identifier": "blur-plus",
       "category": "visual",
       "method": "modrinth",
       "alternatives": []
