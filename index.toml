@@ -37,12 +37,12 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "34ddd4dd06ee90d8ce9a580359feec768991695bb5242384e23004d38676af7b"
+hash = "d0ef8e603520d6abc4df0704e8a87ef58c4c3bc18a738a81946463b28773086b"
 metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "48f3e8891f2e4144ae1e3f14b663100f76fde9c0570f77f352d1974bc2aa59be"
+hash = "dd67a01a9fcb0d040800a98e85ada15c2349952582148d05c8eea027c8ee3325"
 metafile = true
 
 [[files]]
@@ -397,7 +397,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "503f71abbe30e55243114de65671abcaed7c7e27a401eaba2f080131f0cb8506"
+hash = "46df60539f12d70544dc4694de64f80705b37f2abb651942f83161e6320a3dfc"
 metafile = true
 
 [[files]]
