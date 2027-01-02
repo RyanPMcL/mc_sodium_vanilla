@@ -1,0 +1,13 @@
+name = "Signed Paintings"
+filename = "signed_paintings-1.2.19-mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zn26DYtG/versions/ZFfW7iDM/signed_paintings-1.2.19-mc26.4.jar"
+hash-format = "sha512"
+hash = "41343afa1b4e1109bc110602df735b23f613bb70b04730e2de76c6f679bdfd73372b6e3a8e7950e1d33d79044350eeea194952421d81e95f5657642aca1432d0"
+
+[update]
+[update.modrinth]
+mod-id = "zn26DYtG"
+version = "ZFfW7iDM"

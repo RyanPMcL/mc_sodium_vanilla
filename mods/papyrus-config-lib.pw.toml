@@ -1,0 +1,13 @@
+name = "Papyrus Config Library"
+filename = "papyrus-1.1.0-fabric-mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LN9BxssP/versions/SbgAuxST/papyrus-1.1.0-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "3d031fe9fbf096c162c212343ee72d8d49892ed5cd3817f76f81767852dd2fae7594b1c6449ced6ea305884be007e4852ca59a1e9d752d1f17c92add76c6e09b"
+
+[update]
+[update.modrinth]
+mod-id = "LN9BxssP"
+version = "SbgAuxST"
