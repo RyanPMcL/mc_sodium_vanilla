@@ -277,7 +277,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "ffd1ec632518a608022261ea5852d3899893e48a6d5431800fb3fbd0bd6f0f25"
+hash = "ecc2a889898cf2026e4c4e0a9579f1cc515c2f8bedd86bedff460c9182dedf14"
 metafile = true
 
 [[files]]
@@ -367,12 +367,12 @@ metafile = true
 
 [[files]]
 file = "mods/signed-paintings.pw.toml"
-hash = "a595fe857e44f2c70f6306c702045d71f865ca3f3a4675dc95ed4754b52cb63e"
+hash = "949cfe954b21b4410f18f340c3e669090971efe30d2786a716549a6c93673db5"
 metafile = true
 
 [[files]]
 file = "mods/simple-armor-hud.pw.toml"
-hash = "b4283223971a9f9bececc69695e780447d0bab1130c24574e4929f0235b54a57"
+hash = "2ebbddf05f99d19628c66911e17a6c652e56aff8a7e3d631d37d89544ffcea1b"
 metafile = true
 
 [[files]]

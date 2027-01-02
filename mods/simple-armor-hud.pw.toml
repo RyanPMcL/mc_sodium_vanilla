@@ -1,13 +1,13 @@
 name = "Simple Armor Hud"
-filename = "simple-armor-hud-1.12.1-26.4.1.jar"
+filename = "simple-armor-hud-1.12.2-26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/tJflAtvJ/versions/C9Mg0Abb/simple-armor-hud-1.12.1-26.4.1.jar"
+url = "https://cdn.modrinth.com/data/tJflAtvJ/versions/dCammJrc/simple-armor-hud-1.12.2-26.4.1.jar"
 hash-format = "sha512"
-hash = "326846bee31e5ef98aad619eddae1ac63d60aa5917da28cb7a1114489a1d5b71e5aa68f7cf0b5e376f2fb4d89cad1dcda17689fadb7da54feec56271de82ff14"
+hash = "1948472c87d3f302fd48d29c61bb423254109910c2c680ad37455e48ecdc978e485d6e9d94448b20a1e2c364603a5640b50874f3424fcb193f59634343a4d919"
 
 [update]
 [update.modrinth]
 mod-id = "tJflAtvJ"
-version = "C9Mg0Abb"
+version = "dCammJrc"
